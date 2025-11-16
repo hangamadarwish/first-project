@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>find jod</title>
+    
+    <link rel="stylesheet" href="find job.css">
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <section>
+
+       <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand mx-2" href="javascript:void(0)">
+                    <i class="fab fa-google"></i>
+                    <span>Superio</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav ms-auto text-capitalize">
+                    <li class="nav-item">
+                    <a class="nav-link" href="index.html">home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link active" href="find job.html">find job</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="employers.html">employers</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="condidates.html">condidates</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="blog.html">blog</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">pages</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                        <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                        <li><a class="dropdown-item" href="condidates.html">Contact</a></li>
+                        <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                    </ul>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-outline-light mx-2" type="button">Login / Register</button>
+                    <button class="btn btn-light me-2" type="button">Find Post</button>
+                </form>
+                </div>
+            </div>
+         </nav>
+
+
+        
+       <div class="margin bg-light">
+            <div class="container-fluid text-center py-5 bg-light">
+                <h3>Find Jobs</h3>
+                <p>Home / Jobs</p>
+            </div>
+       </div>
+    </section>
+
+
+    <div class="container pt-5 pb-3">
+        <div class="row justify-content-between">
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="row justify-content-start align-items-center">
+                    <div class="col-lg-4 col-md-6 col-sm-6 my-2">
+                        <!-- Offcanvas Sidebar -->
+                        <div class="offcanvas offcanvas-start bg-light" id="demo">
+                            <div class="offcanvas-header">
+                                <h1 class="offcanvas-title"></h1>
+                                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+                            </div>
+
+                            <div class="offcanvas-body">
+                                <div>
+                                    <h5 class="my-1">Search by Keywords</h5>
+                                    <form action="">
+                                        <input type="search" placeholder="job title" class="inputsearch w-100 py-3 bg-white">
+                                    </form>
+                                </div>
+
+                                <div class="mt-3">
+                                    <h5 >Location</h5>
+                                    <form action="">
+                                        <input type="text" placeholder="city" class="inputlocation w-100 py-3 bg-white my-2">
+
+                                        <label for="customRange" class="form-label mb-0 mt-2">Radius around selected destination</label>
+                                        <input type="range" class="form-range" id="customRange">
+
+                                        <span class="badge bg-secondary">100km</span>
+                                    </form>
+                                </div>
+
+                                <div class="mt-2">
+                                    <h5 class="my-1">Category</h5>
+                                    <form action="">
+                                         <select class="select1 w-100 py-3 bg-white">
+                                        <option>categories</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        </select>
+                                    </form>
+                                </div>
+ 
+                                <div class="mt-3">
+                                    <h5>Job Types</h5>
+
+                                     <a href="#afcan1" class="form-check form-switch mx-2 my-1">
+                                        <input x-model="darkmode" type="checkbox" class="form-check-input">
+                                        <label for="">freelancer</label>
+                                     </a>
+                                     <a href="" class="form-check form-switch mx-2 my-1">
+                                        <input x-model="darkmode" type="checkbox" class="form-check-input">
+                                        <label for="">full time</label>
+                                     </a>
+                                     <a href="" class="form-check form-switch mx-2 my-1">
+                                        <input x-model="darkmode" type="checkbox" class="form-check-input">
+                                        <label for="">part time</label>
+                                     </a>
+
+                                </div>
+
+                                <div class="mt-3">
+                                    <h5>Date Posted</h5>
+                                    <a href="#afcan1" class="form-check my-1">
+                                    <input type="radio" class="form-check-input" id="radio1" name="optradio" value="option1" checked>
+                                    <label class="form-check-label" for="radio1">last 24 hour</label>
+                                    </a>
+
+                                    <a href="" class="form-check my-1">
+                                    <input type="radio" class="form-check-input" id="radio2" name="optradio" value="option2">
+                                    <label class="form-check-label" for="radio2">last 7 days</label>
+                                    </a>
+
+                                    <a href="" class="form-check my-1">
+                                    <input type="radio" class="form-check-input">
+                                    <label class="form-check-label">last 14 days</label>
+                                    </a>
+                                </div>
+
+                                <div class="mt-3">
+                                    <h5>Sallary</h5>
+                                    <input type="range" class="form-range" id="customRange">
+                                    <span class="badge bg-secondary">0$ 20000$</span>
+                                </div>
+
+
+                                <div class="mt-3">
+                                    <h5>tags</h5>
+                                    <button class="btn">app</button>
+                                    <button class="btn">design</button>
+                                    <button class="btn">react</button>
+                                </div>
+                                
+                            </div>
+
+                        </div>
+
+                            <!-- Button to open the offcanvas sidebar -->
+                            <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo">
+                            filter <i class="fa fa-bars"></i>
+                            </button>
+                   </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-6 my-2">
+                        <p class="">Show 9 jobs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                 <div class="row justify-content-end">
+                    <div class="col-lg-3 col-md-6 col-sm-12 my-2">
+                        <div class="dropdown">
+                            <button type="button" class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+                                ALL
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Link 1</a></li>
+                                <li><a class="dropdown-item" href="#">Link 2</a></li>
+                                <li><a class="dropdown-item" href="#">Link 3</a></li>
+                            </ul>
+                         </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 my-2">
+                        <div class="dropdown">
+                            <button type="button" class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+                                Sort by
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Link 1</a></li>
+                                <li><a class="dropdown-item" href="#">Link 2</a></li>
+                                <li><a class="dropdown-item" href="#">Link 3</a></li>
+                            </ul>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-fluid pb-5">
+
+        <div class="row">
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">full time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-s fa-3x text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+
+                        <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">part time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-bolt fa-3x w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">freelancer</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-wifi fa-3x bg-warning text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="row" id="afcan2">
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">full time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-s fa-3x text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">part time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-bolt fa-3x w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">freelancer</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-wifi fa-3x bg-warning text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="row" id="afcan1">
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">full time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-s fa-3x text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                        <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">part time</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-bolt fa-3x w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12 my-2" data-aos="fade-up" data-aos-delay="600">
+                <div class="card py-3">
+                    <div class="">
+                        <span class="py-2 px-3 private badge">private</span>
+                        <span class="py-2 px-3 mx-3 full float-end badge rounded-pill">freelancer</span>
+                    </div>
+
+                    <div>
+                        <span class="py-2 px-3 my-2 urgent badge text-start">urgent</span>
+                    </div>
+
+                    <span class="text-center"><i class="fa fa-wifi fa-3x bg-warning text-white w-25 py-4 rounded-circle"></i></span>
+                    <div class="text-center pt-2">
+                        <small>Segment</small>
+                         <a href="single job.html" class="text-decoration-none text-dark">
+                            <p><b>Software Engineer (Android), Libraries</b></p>
+                        </a>
+                        <small><i class="fa fa-map-marker"></i> London, UK</small>
+                    </div>
+
+                    <div class="text-center my-3 threebutton">
+                        <button class="btn rounded-pill">App</button>
+                        <button class="btn mx-1 rounded-pill">Design</button>
+                        <button class="btn rounded-pill">Degital</button>
+                    </div>
+
+                    <span class="text-center"><button class="btn btn-primary rounded-pill">+ 2</button></span>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+
+    <div class="text-center container py-5">
+        <p>Showing 36 of 497 Jobs</p>
+        <div class="progress w-25 mx-auto" style="height:5px">
+            <div class="progress-bar w-25"></div>
+        </div>
+
+        <div><button class="btn ">show more</button></div>
+    </div>
+
+    <hr>
+
+    <footer class="container-fluid pb-3 pt-5">
+        <div class="row pb-5 pt-3">
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <p class="fs-4"><i class="fab fa-google"></i><b> superio</b></p>
+                <span><b>call us</b></span>
+                <p><b>1234567890</b></p>
+                <p>329 Queensberry Street, North VIC
+                3051, Australia.</p>
+                <p>@superio.com</p>
+            </div>
+            <div class="col-lg-2 col-md-6 col-sm-12">
+                <p><b>For Candidates</b></p>
+                <p><a href="">Browse Jobs</a></p>
+                <p><a href="">Browse Categories</a></p>
+                <p><a href="">Candidate Dashboard</a></p>
+                <p><a href="">Job Alerts</a></p>
+                <p><a href="">My Bookmarks</a></p>
+            </div>
+            <div class="col-lg-2 col-md-6 col-sm-12">
+                <p><b>For Employers</b></p>
+                <p><a href="">Browse Categories</a></p>
+                <p><a href="">Candidate Dashboard</a></p>
+                <p><a href="">Job Alerts</a></p>
+                <p><a href="">My Bookmarks</a></p>
+            </div>
+            <div class="col-lg-2 col-md-6 col-sm-12">
+                <p><b>About Us</b></p>
+                <p><a href="">Browse Jobs</a></p>
+                <p><a href="">Browse Categories</a></p>
+                <p><a href="">Candidate Dashboard</a></p>
+                <p><a href="">Job Alerts</a></p>
+                <p><a href="">My Bookmarks</a></p>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <p><b>Join Us On</b></p>
+                <p>We don’t send spam so don’t worry.</p>
+                
+               
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="pt-3">
+            <div class="row justify-content-between">
+                <div class="col-lg-5 col-md-6 col-sm-12">
+                    <p>© 2023 Superio by ib-themes. All Right Reserved.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-12">
+                    <div class="">
+                        <i class="fab fa-telegram mx-2"></i>
+                        <i class="fab fa-facebook mx-2"></i>
+                        <i class="fab fa-twitter mx-2"></i>
+                        <i class="fab fa-whatsapp mx-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+   <script>
+    AOS.init();
+  </script>
+  
+</body>
+</html>

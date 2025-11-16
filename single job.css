@@ -1,0 +1,64 @@
+.margin{
+    margin-top: 56px;
+}
+
+.private{
+    background-color: rgba(127, 255, 212, 0.418);
+    color: green !important;
+}
+
+.full{
+    background-color: rgba(156, 217, 241, 0.397);
+    color: blue !important;
+    
+}
+
+.urgent{
+    background-color: rgba(245, 153, 153, 0.39);
+    color: rgb(102, 36, 36) !important;
+}
+
+.fa-s{
+    background-color: rgb(100, 187, 13); 
+}
+
+.containercard{
+    width: 80%;
+    margin: auto;
+}
+
+.smallsize{
+    font-size: smaller;
+}
+
+/* footer */
+
+footer a{
+    text-decoration: none;
+    color: gray;
+    position: relative;
+}
+
+footer a:hover{
+    color: black;
+    margin-left: 10px;
+    transition: 0.5s;
+}
+
+footer a::before{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: -13px;
+    background-color: black;
+    width: 12px;
+    height: 2px;
+    border-radius: 5px;
+    transform: scale(0);
+    transform-origin: left;
+    transition: 0.5s;
+}
+
+footer a:hover::before{
+    transform: scale(1);
+}

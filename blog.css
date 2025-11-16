@@ -1,0 +1,71 @@
+
+.margin{
+    padding-top: 56px;
+}
+
+.cardimagehover img{
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+    transform-origin: center center;
+}
+
+.cardimagehover1:hover img{
+    transform: scale(1.1);
+}
+
+.cardimagehover{
+    overflow: hidden;
+}
+
+.btnhover1:hover i{
+    display: none;
+}
+.marginauto{
+    width: 95% !important;
+}
+
+.spanone:hover{
+    background-color: rgb(68, 165, 245);
+    color: white !important;
+}
+.spantwo:hover{
+    background-color: rgb(68, 165, 245);
+    color: white !important;
+}
+.spanthree:hover{
+    background-color: rgb(68, 165, 245);
+    color: white !important;
+}
+
+/* footer */
+
+footer a{
+    text-decoration: none;
+    color: gray;
+    position: relative;
+}
+
+footer a:hover{
+    color: black;
+    margin-left: 10px;
+    transition: 0.5s;
+}
+
+footer a::before{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: -13px;
+    background-color: black;
+    width: 12px;
+    height: 2px;
+    border-radius: 5px;
+    transform: scale(0);
+    transform-origin: left;
+    transition: 0.5s;
+}
+
+footer a:hover::before{
+    transform: scale(1);
+}

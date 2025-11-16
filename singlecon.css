@@ -1,0 +1,246 @@
+.margin{
+    margin-top: 56px;
+    background: linear-gradient(to bottom, white, rgba(135, 207, 235, 0.363), white);
+}
+
+
+.imgcir{
+    width: 120px;
+    height: 120px;
+    border-radius: 100%;
+}
+
+.threebutton button{
+    background-color: rgba(178, 216, 241, 0.541) !important;
+    color: gray;
+}
+
+.btnlight{
+    background-color: rgb(202, 200, 200) !important;
+}
+
+.iconblue i{
+    color: gray;
+}
+
+.iconblue{
+   background: linear-gradient(to bottom, white, rgba(243, 242, 242, 0.822));
+}
+.iconblue1{
+    background-color: rgba(243, 242, 242, 0.822);
+}
+
+.imgh{
+    position: relative;
+    object-fit: cover;
+    overflow: hidden;
+}
+.hover{
+
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgba(0, 0, 0, 0.473);
+    color: white;
+    opacity: 0;
+    transition: 1s;
+}
+.imgh:hover >.hover{
+    opacity: 1;
+}
+
+.imgh:hover img{
+    transform: scale(1.1);
+}
+.imgh img{
+     object-fit: cover;
+    transition: transform 0.7s ease;
+    transform-origin: center center;
+}
+
+.modal-body{
+    background-color: rgba(0, 0, 0, 0.356);
+}
+.modal-header{
+    background-color: rgba(0, 0, 0, 0.356);
+}
+.modal-footer{
+    background-color: rgba(0, 0, 0, 0.356);
+}
+.after{
+    position: relative;
+}
+.after::after{
+    content: "";
+    height: 160px;
+    width: 1px;
+    background-color: rgba(129, 28, 28, 0.705);
+    position: absolute;
+    top: 29px;
+    left: -27px;
+    border-radius: 5px;
+    transform: scale(1);
+}
+
+@media (max-width:768px) {
+    .after::after{
+        height: 180px;
+    }
+}
+
+.after::before{
+    content: url(image/m.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+
+}
+
+.after1{
+    position: relative;
+}
+
+.after1::after{
+    content: url(image/h.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+
+}
+
+.urgent{
+    background-color: rgba(245, 153, 153, 0.39);
+    color: rgb(102, 36, 36) !important;
+}
+
+.full{
+    background-color: rgba(127, 214, 248, 0.678);
+}
+
+.margincon{
+    width: 90% !important;
+}
+
+.afterblue1{
+    position: relative;
+}
+
+.afterblue1::after{
+    content: url(image/s.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+
+}
+
+.afterblue{
+    position: relative;
+}
+.afterblue::after{
+    content: "";
+    height: 160px;
+    width: 1px;
+    background-color: blue;
+    position: absolute;
+    top: 35px;
+    left: -30px;
+    border-radius: 5px;
+    transform: scale(1);
+}
+
+@media (max-width:768px) {
+    .afterblue::after{
+        height: 180px;
+    }
+}
+
+.afterblue::before{
+    content: url(image/s.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+}
+
+.warn{
+    background-color: rgba(245, 217, 55, 0.336);
+}
+
+.afteryellow1{
+    position: relative;
+}
+
+.afteryellow1::after{
+    content: url(image/e.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+
+}
+
+.afteryellow{
+    position: relative;
+}
+.afteryellow::after{
+    content: "";
+    height: 160px;
+    width: 1px;
+    background-color: orange;
+    position: absolute;
+    top: 35px;
+    left: -27px;
+    border-radius: 5px;
+    transform: scale(1);
+}
+
+@media (max-width:768px) {
+    .afteryellow::after{
+        height: 180px;
+    }
+}
+
+.afteryellow::before{
+    content: url(image/e.PNG);
+    position: absolute;
+    top: 0;
+    left: -45px;
+    border-radius: 100%;
+}
+
+/* footer */
+
+footer a{
+    text-decoration: none;
+    color: gray;
+    position: relative;
+}
+
+footer a:hover{
+    color: black;
+    margin-left: 10px;
+    transition: 0.5s;
+}
+
+footer a::before{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: -13px;
+    background-color: black;
+    width: 12px;
+    height: 2px;
+    border-radius: 5px;
+    transform: scale(0);
+    transform-origin: left;
+    transition: 0.5s;
+}
+
+footer a:hover::before{
+    transform: scale(1);
+}
